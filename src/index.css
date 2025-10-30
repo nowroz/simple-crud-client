@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* custom container  */
+.custom-container {
+  width: 90%;
+  max-width: 1980px;
+}
